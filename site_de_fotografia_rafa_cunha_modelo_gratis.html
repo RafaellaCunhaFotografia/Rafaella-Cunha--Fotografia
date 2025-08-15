@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rafa Cunha Fotografia | Fotógrafa em [SUA CIDADE]</title>
+  <meta name="description" content="Fotografia profissional em [SUA CIDADE] e região. Ensaios externos, casamentos, gestantes e famílias com estilo natural e luz do dia." />
+  <meta name="keywords" content="fotógrafa, fotógrafo, ensaio fotográfico, casamento, gestante, família, [SUA CIDADE]" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Rafa Cunha Fotografia" />
+  <meta property="og:description" content="Fotografia profissional com sensibilidade e autenticidade em [SUA CIDADE]." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seusite.com" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Rafa+Cunha+Fotografia" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Rafa Cunha Fotografia",
+    "image": "https://seusite.com/capa.jpg",
+    "url": "https://seusite.com",
+    "telephone": "+55 00 00000-0000",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "[SUA CIDADE]",
+      "addressRegion": "[SEU ESTADO]",
+      "addressCountry": "BR"
+    },
+    "areaServed": "[SUA CIDADE] e região",
+    "sameAs": [
+      "https://www.instagram.com/seuusuario",
+      "https://www.facebook.com/seuusuario"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f0f10; --muted:#1a1b1e; --text:#f4f4f5; --sub:#c6c7cb; --pri:#f0bf6a; --pri-contrast:#181818;
+      --shadow: 0 10px 25px rgba(0,0,0,.25);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:50;background:rgba(15,15,16,.6);backdrop-filter:blur(12px);border-bottom:1px solid #222}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .brand-logo{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--pri),#ffd59a);box-shadow:var(--shadow)}
+    .brand h1{font-size:18px;margin:0;font-weight:600}
+    .menu{display:flex;gap:18px}
+    .menu a{padding:8px 12px;border-radius:999px;border:1px solid transparent}
+    .menu a:hover{border-color:#2a2b2f;background:var(--muted)}
+    .cta{background:var(--pri);color:var(--pri-contrast);padding:10px 16px;border-radius:999px;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:72px 20px}
+    .hero .copy h2{font-size:40px;line-height:1.1;margin:0 0 12px}
+    .hero .copy p{color:var(--sub);margin:0 0 22px}
+    .badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:#111;background:linear-gradient(135deg,var(--pri),#ffd59a);padding:6px 12px;border-radius:999px;margin-bottom:14px}
+    .hero .buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 16px;border-radius:12px;border:1px solid #2a2b2f;background:var(--muted)}
+    .btn.pri{background:var(--pri);color:var(--pri-contrast);border-color:transparent;font-weight:600}
+    .hero .cover{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #2a2b2f}
+
+    /* Sections */
+    section{padding:64px 20px;border-top:1px solid #1b1c1f}
+    section .title{font-size:28px;margin:0 0 8px}
+    section .sub{color:var(--sub);margin:0 0 24px}
+
+    /* About */
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .card{background:var(--muted);border:1px solid #2a2b2f;border-radius:18px;padding:24px;box-shadow:var(--shadow)}
+
+    /* Portfolio */
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+    .chip{padding:8px 12px;border:1px solid #2a2b2f;border-radius:999px;cursor:pointer;background:#141416}
+    .chip.active{background:var(--pri);color:var(--pri-contrast);border-color:transparent}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:10px}
+    .tile{position:relative;overflow:hidden;border-radius:14px;border:1px solid #2a2b2f}
+    .tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+    .tile:hover img{transform:scale(1.06)}
+    .col-6{grid-column:span 6}
+    .col-3{grid-column:span 3}
+    .col-4{grid-column:span 4}
+
+    /* Services */
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .price{font-size:24px;font-weight:700;color:var(--pri)}
+
+    /* Testimonials */
+    .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    blockquote{margin:0}
+    .quote{background:var(--muted);border:1px solid #2a2b2f;border-radius:18px;padding:20px}
+    .quote footer{margin-top:10px;color:var(--sub);font-size:14px}
+
+    /* Contact */
+    form{display:grid;gap:12px}
+    input, textarea{background:#141416;border:1px solid #2a2b2f;border-radius:12px;padding:12px;color:var(--text)}
+    button[type=submit]{background:var(--pri);color:var(--pri-contrast);padding:12px 16px;border:0;border-radius:12px;font-weight:700}
+    .contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px}
+
+    /* Footer */
+    footer{padding:28px 20px;color:var(--sub);border-top:1px solid #1b1c1f}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .about{grid-template-columns:1fr}
+      .cards, .quotes, .contact-cards{grid-template-columns:1fr}
+      .col-6{grid-column:span 12}
+      .col-4{grid-column:span 6}
+      .col-3{grid-column:span 6}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand" aria-label="Página inicial">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <h1>Rafa Cunha Fotografia</h1>
+      </a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato" class="cta">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO / INÍCIO -->
+    <section id="inicio" class="hero" aria-label="Seção inicial">
+      <div class="copy">
+        <span class="badge">Fotografia em [SUA CIDADE] e região</span>
+        <h2>Capturando momentos únicos com sensibilidade e autenticidade.</h2>
+        <p>Ensaios externos, casamentos, gestantes e famílias com estilo natural e luz do dia.</p>
+        <div class="buttons">
+          <a class="btn pri" href="#portfolio">Ver Portfólio</a>
+          <a class="btn" href="#servicos">Ver Serviços</a>
+        </div>
+      </div>
+      <div class="cover" aria-hidden="true">
+        <!-- Substitua pela sua foto de capa (1920x1280 recomendado) -->
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1920&auto=format&fit=crop" alt="Fotógrafa segurando câmera ao pôr do sol" loading="eager">
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" aria-label="Sobre mim">
+      <h3 class="title">Sobre mim</h3>
+      <p class="sub">Conheça quem está por trás das lentes.</p>
+      <div class="about">
+        <article class="card">
+          <p>Olá! Eu sou <strong>Rafa Cunha</strong>, fotógrafa apaixonada por contar histórias reais. Meu estilo é natural, com foco na luz do dia, cores suaves e momentos espontâneos. Acredito que cada clique é uma memória que merece ser guardada para sempre.</p>
+          <p>Atendo em <strong>[SUA CIDADE]</strong> e região. Se você busca fotos leves, sinceras e com aquele toque de sol, vamos criar juntas(os) um ensaio com a sua cara.</p>
+        </article>
+        <aside class="card">
+          <ul style="list-style:none;padding-left:0;margin:0;display:grid;gap:10px">
+            <li>✅ Estilo natural e luz do dia</li>
+            <li>✅ Direção leve e poses espontâneas</li>
+            <li>✅ Entrega em alta qualidade</li>
+            <li>✅ Opção de ensaio ao ar livre</li>
+          </ul>
+          <div style="height:12px"></div>
+          <a class="cta" href="#contato" style="display:inline-block">Solicitar orçamento</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" aria-label="Portfólio">
+      <h3 class="title">Portfólio</h3>
+      <p class="sub">Selecione uma categoria para filtrar.</p>
+      <div class="filters" role="tablist" aria-label="Filtros de portfólio">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">Tudo</button>
+        <button class="chip" data-filter="casamento" role="tab">Casamentos</button>
+        <button class="chip" data-filter="familia" role="tab">Famílias</button>
+        <button class="chip" data-filter="gestante" role="tab">Gestantes</button>
+        <button class="chip" data-filter="ensaio" role="tab">Ensaios Individuais</button>
+      </div>
+      <div class="grid" id="grid">
+        <!-- Troque as imagens pelos seus trabalhos. Use nomes de arquivo descritivos para SEO. -->
+        <figure class="tile col-6" data-cat="casamento">
+          <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd53?q=80&w=1200&auto=format&fit=crop" alt="Casamento ao ar livre com luz do pôr do sol">
+        </figure>
+        <figure class="tile col-3" data-cat="familia">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=800&auto=format&fit=crop" alt="Família sorrindo durante ensaio no parque">
+        </figure>
+        <figure class="tile col-3" data-cat="gestante">
+          <img src="https://images.unsplash.com/photo-1485795959911-ea5ebf41b6ae?q=80&w=800&auto=format&fit=crop" alt="Ensaio de gestante com vestido esvoaçante">
+        </figure>
+        <figure class="tile col-4" data-cat="ensaio">
+          <img src="https://images.unsplash.com/photo-1520970014086-2208d157c9e2?q=80&w=1000&auto=format&fit=crop" alt="Retrato feminino com luz dourada">
+        </figure>
+        <figure class="tile col-4" data-cat="casamento">
+          <img src="https://images.unsplash.com/photo-1496412705862-e0088f16f791?q=80&w=1000&auto=format&fit=crop" alt="Noivos trocando votos de casamento">
+        </figure>
+        <figure class="tile col-4" data-cat="familia">
+          <img src="https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?q=80&w=1000&auto=format&fit=crop" alt="Criança correndo na praia ao pôr do sol">
+        </figure>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" aria-label="Serviços e pacotes">
+      <h3 class="title">Serviços</h3>
+      <p class="sub">Pacotes mais escolhidos. Valores podem variar conforme data e local.</p>
+      <div class="cards">
+        <article class="card">
+          <h4>Ensaio Externo</h4>
+          <p class="price">R$ [XXX]</p>
+          <ul>
+            <li>Até 2 horas de sessão</li>
+            <li>Até 2 looks</li>
+            <li>Seleção e tratamento profissional</li>
+            <li>Entrega em galeria online</li>
+          </ul>
+          <a class="cta" href="#contato">Quero esse</a>
+        </article>
+        <article class="card">
+          <h4>Casamentos & Eventos</h4>
+          <p class="price">A partir de R$ [XXXX]</p>
+          <ul>
+            <li>Cobertura fotográfica completa</li>
+            <li>Ensaio pré-wedding opcional</li>
+            <li>Timeline personalizado</li>
+            <li>Entrega em alta resolução</li>
+          </ul>
+          <a class="cta" href="#contato">Solicitar orçamento</a>
+        </article>
+        <article class="card">
+          <h4>Famílias & Gestantes</h4>
+          <p class="price">R$ [XXX]</p>
+          <ul>
+            <li>Em casa ou local especial</li>
+            <li>Direção leve e espontânea</li>
+            <li>Tratamento cuidadoso</li>
+            <li>Galeria para compartilhar</li>
+          </ul>
+          <a class="cta" href="#contato">Quero esse</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS (opcional) -->
+    <section aria-label="Depoimentos de clientes">
+      <h3 class="title">Depoimentos</h3>
+      <p class="sub">O que os clientes dizem sobre a experiência.</p>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote>Fotos incríveis e experiência leve do começo ao fim. A Rafa tem um olhar sensível!</blockquote>
+          <footer>— Ana & Felipe</footer>
+        </figure>
+        <figure class="quote">
+          <blockquote>Amamos cada foto! Direção natural e registros espontâneos do jeitinho que queríamos.</blockquote>
+          <footer>— Júlia M.</footer>
+        </figure>
+        <figure class="quote">
+          <blockquote>Profissional pontual, atenciosa e muito talentosa. Recomendo de olhos fechados.</blockquote>
+          <footer>— Família Castro</footer>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" aria-label="Contato">
+      <h3 class="title">Vamos conversar?</h3>
+      <p class="sub">Preencha o formulário ou fale direto no WhatsApp.</p>
+      <div class="contact-cards">
+        <div class="card">
+          <strong>WhatsApp</strong>
+          <p><a href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener">+55 (XX) XXXXX-XXXX</a></p>
+        </div>
+        <div class="card">
+          <strong>E-mail</strong>
+          <p><a href="mailto:contato@seusite.com">contato@seusite.com</a></p>
+        </div>
+        <div class="card">
+          <strong>Local</strong>
+          <p>[SUA CIDADE] • Atendo em toda a região</p>
+        </div>
+      </div>
+
+      <!-- Formulário via Formspree (grátis). Troque a action pelo seu endpoint. -->
+      <form action="https://formspree.io/f/SEUCODIGO" method="POST">
+        <input type="text" name="nome" placeholder="Seu nome" required>
+        <input type="email" name="email" placeholder="Seu e-mail" required>
+        <input type="tel" name="telefone" placeholder="Seu telefone">
+        <textarea name="mensagem" rows="4" placeholder="Conte um pouco sobre o ensaio que você quer" required></textarea>
+        <button type="submit">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
+      <small>© <span id="year"></span> Rafa Cunha Fotografia – Todos os direitos reservados.</small>
+      <small><a href="#inicio">Voltar ao topo ↑</a></small>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp" style="position:fixed;right:18px;bottom:18px;background:#25d366;color:#0b2615;padding:14px 16px;border-radius:999px;box-shadow:var(--shadow);font-weight:700">WhatsApp</a>
+
+  <script>
+    // Ano automático
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Filtros do portfólio
+    const chips = document.querySelectorAll('.chip');
+    const items = document.querySelectorAll('#grid .tile');
+
+    chips.forEach(ch => ch.addEventListener('click', () => {
+      chips.forEach(c => c.classList.remove('active'));
+      ch.classList.add('active');
+      const f = ch.dataset.filter;
+      items.forEach(it => {
+        it.style.display = (f === 'all' || it.dataset.cat === f) ? 'block' : 'none';
+      });
+    }));
+  </script>
+</body>
+</html>
